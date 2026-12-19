@@ -46,6 +46,7 @@ Work experience
 Services
 ======
 * Program Committee
+  * CCS: 2027
   * NDSS: 2027
   * LLM4Sec: 2026
 
